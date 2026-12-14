@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.irenesara.kaixo",
+    "sha256_cert_fingerprints": ["2A:84:C5:94:17:B9:9E:A8:DB:45:C0:81:17:2E:01:61:EC:7C:76:9B:B2:7D:A7:56:87:09:8F:0E:C0:FC:F7:05"]
+  }
+}]
